@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brocard's problem n! + 1 = m²: every n up to 4·10^9 sieved again with the published primes</title>
+    <meta
+      name="description"
+      content="Is n! + 1 a square only for n = 4, 5, 7? A quadratic-residue sieve in plain TypeScript reruns Berndt–Galway (10^9) and Tim Peters (4·10^9) with their own 40 primes, and rechecks the published claims."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141518'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' text-anchor='middle' fill='%23338ced'%3En!%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Brocard's problem <span>n! + 1 = m²</span></h1>
+        <p class="sub">
+          4! + 1 = 5², 5! + 1 = 11², 7! + 1 = 71². Brocard asked in 1876 whether there are any others; Ramanujan asked again in 1913.
+          Nobody knows. Computer searches have found none up to 10<sup>15</sup>.
+        </p>
+        <p class="sub">
+          The searches all use one test. For a prime <b>p &gt; n</b>, a square stays a square mod p, so n! + 1 must be a
+          <b>quadratic residue mod p</b>. Each prime rules out about half of all n. Forty primes leave about one n in 2<sup>40</sup>.
+          This page reruns two published searches with <b>the same 40 primes</b>, in plain TypeScript.
+        </p>
+        <p class="sub" id="lede"></p>
+      </header>
+
+      <div id="wrap">
+        <div class="stage">
+          <h3>test one n <span class="dim">— n! mod p for 40 primes p, in a Web Worker</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <input id="num" value="5040" spellcheck="false" aria-label="n" class="short" />
+              <label class="sel">primes
+                <select id="set">
+                  <option value="next">first 40 after n</option>
+                  <option value="bg">Berndt–Galway: first 40 after 10⁹</option>
+                  <option value="peters">Peters: first 40 after 4·10⁹</option>
+                </select>
+              </label>
+              <button id="go" class="primary">Test</button>
+              <div class="chips" id="chips"></div>
+            </div>
+            <div id="out"></div>
+          </div>
+
+          <h3>how deep n gets <span class="dim">— number of n whose first d primes all pass</span></h3>
+          <div class="panel">
+            <canvas id="chart" width="1280" height="460" aria-label="n passing the first d primes, against N/2^d"></canvas>
+            <div class="tip" id="tip" hidden></div>
+            <div class="legend" id="legend"></div>
+            <p class="small dim" id="chartNote"></p>
+            <details><summary>table</summary><div class="scroll"><table id="depthTable"></table></div></details>
+          </div>
+
+          <h3>deepest n <span class="dim">— 40-prime patterns (█ residue, · non-residue)</span></h3>
+          <div class="panel"><div class="scroll"><table id="deep"></table></div></div>
+        </div>
+
+        <div class="side">
+          <h3>rechecked <span class="dim">— published claims</span></h3>
+          <div class="panel"><div id="checks" class="scroll"></div></div>
+          <h3>n! + A = m², 2 ≤ A ≤ 2500 <span class="dim">— every solution</span></h3>
+          <div class="panel"><div class="scroll"><table id="sols"></table></div><p class="small dim" id="solsNote"></p></div>
+          <h3>record depth in order of n <span class="dim">— Peters primes</span></h3>
+          <div class="panel"><div class="scroll"><table id="rec"></table></div></div>
+        </div>
+      </div>
+
+      <footer>
+        Source, engine and data:
+        <a href="https://github.com/sen-ltd/brocard-problem">github.com/sen-ltd/brocard-problem</a> · MIT · SEN LLC
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

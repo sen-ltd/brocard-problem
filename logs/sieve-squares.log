@@ -1,0 +1,16 @@
+squares: N = 10000000, primes 10000019 … 10000741, 50 addend(s), mode depth, 2 workers, 12 cpus
+phase A: 10 groups of 4 primes to do
+  ckpt group 1 done, 1 s
+  ckpt group 2 done, 1 s
+  ckpt group 3 done, 2 s
+  ckpt group 4 done, 2 s
+  ckpt group 5 done, 2 s
+  ckpt group 6 done, 2 s
+  ckpt group 7 done, 3 s
+  ckpt group 8 done, 3 s
+  ckpt group 9 done, 4 s
+  ckpt group 10 done, 4 s
+phase A done, 4 s
+phase B: 10 tasks (0 cached)
+  10/10 tasks, 454 s, eta 0 s
+done squares: 454 s, 2.307e+8 mulmods, 1.000e+9 tests; passed all 40: 4 (A=1), 4 (A=25), 5 (A=1), 5 (A=49), 5 (A=169), 5 (A=841), 6 (A=9), 6 (A=64), 6 (A=121), 6 (A=576), 6 (A=961), 6 (A=1681), 7 (A=1), 7 (A=144), 7 (A=289), 7 (A=1521), 7 (A=1849), 8 (A=81), 8 (A=484), 8 (A=1296), 8 (A=2116), 9 (A=729), 9 (A=1936), 10 (A=225), 11 (A=324)

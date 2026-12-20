@@ -1,0 +1,54 @@
+bg: N = 1000000000, primes 1000000007 … 1000000801, 1 addend(s), mode full, 4 workers, 12 cpus
+phase A: 10 groups of 4 primes to do
+  ckpt group 2 done, 77 s
+  ckpt group 4 done, 77 s
+  ckpt group 3 done, 78 s
+  ckpt group 1 done, 78 s
+  ckpt group 6 done, 142 s
+  ckpt group 5 done, 142 s
+  ckpt group 7 done, 142 s
+  ckpt group 8 done, 142 s
+  ckpt group 10 done, 199 s
+  ckpt group 9 done, 199 s
+phase A done, 199 s
+phase B: 954 tasks (0 cached)
+  25/954 tasks, 270 s, eta 2649 s
+  50/954 tasks, 327 s, eta 2310 s
+  75/954 tasks, 406 s, eta 2429 s
+  100/954 tasks, 462 s, eta 2242 s
+  125/954 tasks, 547 s, eta 2306 s
+  150/954 tasks, 588 s, eta 2085 s
+  175/954 tasks, 611 s, eta 1833 s
+  200/954 tasks, 635 s, eta 1645 s
+  225/954 tasks, 661 s, eta 1496 s
+  250/954 tasks, 689 s, eta 1380 s
+  275/954 tasks, 713 s, eta 1268 s
+  300/954 tasks, 751 s, eta 1202 s
+  325/954 tasks, 775 s, eta 1114 s
+  350/954 tasks, 792 s, eta 1024 s
+  375/954 tasks, 818 s, eta 955 s
+  400/954 tasks, 867 s, eta 925 s
+  425/954 tasks, 915 s, eta 891 s
+  450/954 tasks, 956 s, eta 848 s
+  475/954 tasks, 1002 s, eta 810 s
+  500/954 tasks, 1054 s, eta 776 s
+  525/954 tasks, 1099 s, eta 735 s
+  550/954 tasks, 1147 s, eta 696 s
+  575/954 tasks, 1184 s, eta 649 s
+  600/954 tasks, 1230 s, eta 608 s
+  625/954 tasks, 1265 s, eta 561 s
+  650/954 tasks, 1297 s, eta 514 s
+  675/954 tasks, 1339 s, eta 471 s
+  700/954 tasks, 1393 s, eta 433 s
+  725/954 tasks, 1444 s, eta 393 s
+  750/954 tasks, 1494 s, eta 352 s
+  775/954 tasks, 1529 s, eta 307 s
+  800/954 tasks, 1567 s, eta 263 s
+  825/954 tasks, 1616 s, eta 222 s
+  850/954 tasks, 1664 s, eta 179 s
+  875/954 tasks, 1716 s, eta 137 s
+  900/954 tasks, 1764 s, eta 94 s
+  925/954 tasks, 1809 s, eta 50 s
+  950/954 tasks, 1857 s, eta 7 s
+  954/954 tasks, 1863 s, eta 0 s
+done bg: 1863 s, 3.238e+10 mulmods, 1.000e+10 tests; passed all 40: 4 (A=1), 5 (A=1), 7 (A=1)
