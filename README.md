@@ -107,3 +107,10 @@ The sieve caches the checkpoint tables in `runs/ckpt/` (not in git, about 80 MB 
 ## License
 
 MIT © 2026 SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/brocard-problem/
+- 📝 記事: https://qiita.com/sen-ltd/items/adf29166ac41a6287dd4
+<!-- /sen-publish:links -->
